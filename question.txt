@@ -1,0 +1,72 @@
+Two sum - https://leetcode.com/problems/two-sum/submissions/1944677033/
+
+Running Sum- https://leetcode.com/problems/running-sum-of-1d-array/submissions/1891149368/
+
+Find Pivot Index - https://leetcode.com/problems/find-pivot-index/submissions/1904769869/
+
+Max Subarray sum - https://leetcode.com/problems/maximum-subarray/submissions/1947160390/
+
+Valid Anagram - https://leetcode.com/problems/valid-anagram/submissions/1724397989/
+
+Intersection of 2 arrays - https://leetcode.com/problems/intersection-of-two-arrays-ii/submissions/1904774037/
+
+Range sum query - https://leetcode.com/problems/range-sum-query-immutable/submissions/1914640713/
+
+Subarray sum equals k - https://leetcode.com/problems/subarray-sum-equals-k/submissions/1835350341/
+
+Two sum 2 - https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/submissions/1757921151/
+
+Valid Palindrome - https://leetcode.com/problems/valid-palindrome/submissions/1752378097/
+
+Container with most water - https://leetcode.com/problems/container-with-most-water/submissions/1752378097/
+
+Sort Colors- https://leetcode.com/problems/sort-colors/submissions/1822219022/
+
+Longest Substring Without Repeating Characters - https://leetcode.com/problems/longest-substring-without-repeating-characters/submissions/1944701830/
+
+Permutation in String - https://leetcode.com/problems/permutation-in-string/submissions/1764870761/
+
+Reverse Linked List - https://leetcode.com/problems/reverse-linked-list/submissions/1950337489/
+
+Middle of Linked List - https://leetcode.com/problems/middle-of-the-linked-list/submissions/1635457868/
+
+Linked List Cycle - https://leetcode.com/problems/linked-list-cycle/submissions/1948110001/
+
+Palindrome Linked List - https://leetcode.com/problems/palindrome-linked-list/submissions/1905936200/
+
+Merge Two Sorted Lists - https://leetcode.com/problems/merge-two-sorted-lists/submissions/1950355030/
+
+Binary Search - https://leetcode.com/problems/binary-search/submissions/1865214572/
+
+Search Insert Position - https://leetcode.com/problems/search-insert-position/submissions/1866771226/
+
+Find Peak Element - https://leetcode.com/problems/find-peak-element/submissions/1846102970/
+
+First Bad Version - https://leetcode.com/problems/first-bad-version/submissions/1903008805/
+
+Find Minimum in Rotated Sorted Array - https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/submissions/1836150194/
+
+Search in Rotated Sorted Array - https://leetcode.com/problems/search-in-rotated-sorted-array/submissions/1633661635/
+
+Search a 2D Matrix - https://leetcode.com/problems/search-a-2d-matrix/submissions/1803030206/
+
+Koko Eating Bananas - https://leetcode.com/problems/koko-eating-bananas/submissions/1874522225/
+
+Sqrt(x) - https://leetcode.com/problems/sqrtx/submissions/1803031472/
+
+Maximum Depth of Binary Tree - https://leetcode.com/problems/maximum-depth-of-binary-tree/submissions/1951239231/
+
+Same Tree - https://leetcode.com/problems/same-tree/submissions/1802100687/
+
+Invert Binary Tree - https://leetcode.com/problems/invert-binary-tree/submissions/1815655429/
+
+Diameter of Binary Tree - https://leetcode.com/problems/diameter-of-binary-tree/submissions/1802072308/
+
+Path Sum - https://leetcode.com/problems/path-sum/submissions/1797236625/
+
+Binary Tree Right Side View - https://leetcode.com/problems/binary-tree-right-side-view/submissions/1743159751/
+
+
+
+
+
